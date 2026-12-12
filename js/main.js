@@ -1,10 +1,8 @@
-// ===== EDIT YOUR LINKS HERE =====
-// Paste your real links between the quotes. Empty links show a small message instead.
 var LINKS = {
-  github: "",        // example: "https://github.com/yourusername"
-  linkedin: "",      // example: "https://www.linkedin.com/in/yourname"
-  herwayRepo: "",    // GitHub repository of HerWay
-  herwayDemo: "",    // live website of HerWay (needs the backend to be hosted)
+  github: "https://github.com/sahmed310",
+  linkedin: "",
+  herwayRepo: "https://github.com/sahmed310/HerWay",
+  herwayDemo: "",
   lifewiseRepo: "",
   lifewiseDemo: ""
 };
