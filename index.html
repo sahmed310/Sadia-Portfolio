@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadia Ahmed | CSE Student and Web Developer</title>
+  <meta name="description" content="Portfolio of Sadia Ahmed, a Computer Science and Engineering student at Metropolitan University, Sylhet. Featured project: HerWay, a full-stack web app built with Node.js, Express and MongoDB.">
+  <meta name="theme-color" content="#0a0b14">
+  <meta name="author" content="Sadia Ahmed">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sadia Ahmed | CSE Student and Web Developer">
+  <meta property="og:description" content="CSE student, researcher and web developer in training. See my HerWay project, education and experience.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Sadia Ahmed","jobTitle":"Computer Science and Engineering student","email":"ahmedsadia310@gmail.com","alumniOf":"Scholarshome, Sylhet","affiliation":{"@type":"CollegeOrUniversity","name":"Metropolitan University, Sylhet"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="grid"></span></div>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a href="#home" class="brand" aria-label="Sadia Ahmed, home"><span class="brand-mark">SA</span><span class="brand-name">Sadia Ahmed</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio 2026</p>
+          <h1>Hi, I'm <span class="grad">Sadia Ahmed.</span></h1>
+          <p class="role">I am a <span id="typed" data-roles='["CSE Student","Web Developer in Training","Curious Researcher","IELTS Instructor"]'></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="lead">Computer Science and Engineering student at Metropolitan University, Sylhet. I enjoy research, teaching and building web projects. My featured work includes HerWay, a full-stack website with moderated reviews, and LifeWise, an AI-integrated project.</p>
+          <div class="cta">
+            <a href="#projects" class="btn btn-main">Explore My Work</a>
+            <a href="assets/Sadia_Ahmed_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+          </div>
+          <ul class="social" aria-label="Social links">
+            <li><a href="#" data-link="github" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a></li>
+            <li><a href="#" data-link="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+            <li><a href="mailto:ahmedsadia310@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-top"><i></i><i></i><i></i><span>herway.js</span></div>
+<pre><code><span class="k">const</span> herway = {
+  name: <span class="s">"HerWay"</span>,
+  stack: [<span class="s">"Node.js"</span>, <span class="s">"Express"</span>,
+          <span class="s">"MongoDB"</span>],
+  reviews: <span class="s">"checked by an admin"</span>,
+  unknown: <span class="s">"Not confirmed"</span>,
+  status: <span class="s">"student prototype"</span>
+};</code></pre>
+          </div>
+          <span class="chip c1">HTML</span><span class="chip c2">CSS</span><span class="chip c3">JavaScript</span><span class="chip c4">REST API</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">About</p><h2>A student who likes to research and build</h2></header>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>I am studying Computer Science and Engineering at Metropolitan University, Sylhet (Batch 2022). Before and alongside my degree I worked as an IELTS instructor and taught a British curriculum student at home. Teaching taught me to plan, to be patient and to explain things step by step.</p>
+            <p>I have also taken part in debates, olympiads and workshops. They helped me with problem solving, logical arguing and teamwork. In my web project course I built HerWay, my first full-stack project.</p>
+            <p>My interest in software development has grown through coursework and hands-on projects. Building HerWay gave me experience connecting a user-facing website with backend services and a database. I am continuing to strengthen my programming fundamentals while exploring AI and data-driven applications.</p>
+            <p>I hope to keep learning through practical projects, collaborative work and research, while building technology that is useful and accessible to people.</p>
+          </div>
+          <ul class="facts reveal">
+            <li class="glass"><span>Education</span><b>BSc in CSE, Metropolitan University</b></li>
+            <li class="glass"><span>Technical interests</span><b>Web development, research</b></li>
+            <li class="glass"><span>Also</span><b>Teaching, debate, public speaking</b></li>
+            <li class="glass"><span>Languages</span><b>Multilingual, IELTS 7.5</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">Skills</p><h2>What I work with</h2>
+          <p class="muted">The skill indicators reflect my current learning stage and practical experience; they are not formal test scores.</p>
+          <p class="legend"><span><i class="d on"></i>Learning</span><span><i class="d on"></i><i class="d on"></i>Used in a project</span><span><i class="d on"></i><i class="d on"></i><i class="d on"></i>Comfortable</span></p>
+        </header>
+
+        <div class="skill-groups">
+          <div class="reveal">
+            <h3>Programming languages</h3>
+            <ul class="skills">
+              <li class="skill glass" data-level="2"><b>HTML</b><span class="meter"><i></i><i></i><i></i></span><small>Used in HerWay</small></li>
+              <li class="skill glass" data-level="2"><b>CSS</b><span class="meter"><i></i><i></i><i></i></span><small>Used in HerWay</small></li>
+              <li class="skill glass" data-level="2"><b>JavaScript</b><span class="meter"><i></i><i></i><i></i></span><small>Used in HerWay</small></li>
+              <li class="skill glass" data-level="1"><b>Python</b><span class="meter"><i></i><i></i><i></i></span><small>Learning</small></li>
+              <li class="skill glass" data-level="1"><b>Java</b><span class="meter"><i></i><i></i><i></i></span><small>Learning</small></li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3>Development</h3>
+            <ul class="skills">
+              <li class="skill glass" data-level="2"><b>Frontend development</b><span class="meter"><i></i><i></i><i></i></span><small>Used in HerWay</small></li>
+              <li class="skill glass" data-level="1"><b>Backend development</b><span class="meter"><i></i><i></i><i></i></span><small>Node.js, Express, MongoDB (beginner)</small></li>
+              <li class="skill glass" data-level="2"><b>Responsive web design</b><span class="meter"><i></i><i></i><i></i></span><small>Used in HerWay</small></li>
+              <li class="skill glass" data-level="0"><b>API integration</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3>AI and data</h3>
+            <ul class="skills">
+              <li class="skill glass" data-level="0"><b>Machine learning</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+              <li class="skill glass" data-level="0"><b>Data processing</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+              <li class="skill glass" data-level="0"><b>AI integration</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3>Tools</h3>
+            <ul class="skills">
+              <li class="skill glass" data-level="0"><b>Git and GitHub</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+              <li class="skill glass" data-level="0"><b>VS Code</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+              <li class="skill glass" data-level="0"><b>Figma</b><span class="meter"><i></i><i></i><i></i></span><small>Exploring</small></li>
+              <li class="skill glass" data-level="2"><b>WordPress</b><span class="meter"><i></i><i></i><i></i></span><small>On my resume</small></li>
+              <li class="skill glass" data-level="2"><b>Canva and Microsoft Office</b><span class="meter"><i></i><i></i><i></i></span><small>On my resume</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">Projects</p><h2>Featured work</h2></header>
+        <div class="projects">
+
+          <article class="project glass reveal">
+            <div class="shot" aria-hidden="true"><div class="shot-bar"><i></i><i></i><i></i></div><div class="shot-body"><b>HerWay</b><small>Screenshot goes here</small></div></div>
+            <div class="project-info">
+              <p class="tag">Full-stack web app · University project</p>
+              <h3>HerWay</h3>
+              <p>A website to find restaurants and cafés in Sylhet and read first-hand experiences from women. "A Google Map for Women, Made by Women". Reviews are checked by an admin before they are published.</p>
+              <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
+              <div class="cta small">
+                <button class="btn btn-main" data-open="dlg-herway" type="button">View details</button>
+                <a href="#" class="btn btn-ghost" data-link="herwayDemo">Live Demo</a>
+                <a href="#" class="btn btn-ghost" data-link="herwayRepo">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project glass reveal">
+            <div class="shot alt" aria-hidden="true"><div class="shot-bar"><i></i><i></i><i></i></div><div class="shot-body"><b>LifeWise</b><small>Screenshot goes here</small></div></div>
+            <div class="project-info">
+              <p class="tag">AI-integrated application</p>
+              <h3>LifeWise</h3>
+              <p>An application that includes income prediction using machine learning.</p>
+              <p class="muted">The project is being developed further. More implementation details and a demonstration will be added as the work progresses.</p>
+              <div class="cta small">
+                <button class="btn btn-main" data-open="dlg-lifewise" type="button">View details</button>
+                <a href="#" class="btn btn-ghost" data-link="lifewiseDemo">Live Demo</a>
+                <a href="#" class="btn btn-ghost" data-link="lifewiseRepo">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project more glass reveal">
+            <p class="tag">Coming later</p>
+            <h3>More projects</h3>
+            <p class="muted">Space for my next projects. Copy one project card in <code>index.html</code> to add a new one.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">Education</p><h2>Where I study</h2></header>
+        <ol class="timeline">
+          <li class="reveal">
+            <p class="when">July 2023 – Present</p>
+            <div class="glass">
+              <h3>BSc in Computer Science and Engineering</h3>
+              <p class="muted">Metropolitan University, Sylhet · Department of CSE · Batch 2022</p>
+
+            </div>
+          </li>
+          <li class="reveal">
+            <p class="when">Completed</p>
+            <div class="glass">
+              <h3>Higher Secondary Certificate</h3>
+              <p class="muted">Scholarshome, Sylhet</p>
+              <p>GPA 5.0 out of 5.0</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">Experience and achievements</p><h2>Teaching, leading, competing</h2></header>
+        <div class="filters reveal" role="group" aria-label="Filter achievements">
+          <button type="button" class="on" data-filter="all">All</button>
+          <button type="button" data-filter="experience">Experience</button>
+          <button type="button" data-filter="leadership">Leadership</button>
+          <button type="button" data-filter="competition">Competitions</button>
+          <button type="button" data-filter="certification">Certifications</button>
+        </div>
+        <div class="ach-grid">
+          <article class="ach glass reveal" data-cat="leadership"><p class="when">June 2025 – Present</p><h3>Press Secretary, MUGAS</h3><p>Metropolitan University Geographical and Astronomical Society. I manage communication and publicity for events, work with members and outside groups, and help spread astronomy awareness.</p></article>
+          <article class="ach glass reveal" data-cat="experience"><p class="when">April 2024 – July 2024</p><h3>IELTS Instructor</h3><p>Hexa's IELTS Coaching Centre, Sylhet. I taught Listening, Reading, Writing and Speaking and gave feedback on practice tests.</p></article>
+          <article class="ach glass reveal" data-cat="experience"><p class="when">July 2023 – August 2025</p><h3>Private Educator</h3><p>I taught a British curriculum student at home and guided six IELTS candidates with detailed feedback.</p></article>
+          <article class="ach glass reveal" data-cat="competition"><p class="when">10–12 November 2023</p><h3>Second runner-up, Case Gambit</h3><p>Case study competition during EEE Day at Khulna University of Science and Technology (KUET). We worked on eco-friendly and low-cost startup ideas.</p></article>
+          <article class="ach glass reveal" data-cat="competition"><p class="when">9–10 September 2023</p><h3>Honorary mention, Astro Olympiad</h3><p>Bangladesh Olympiad on Astronomy and Astrophysics at Shahjalal University of Science and Technology (SUST).</p></article>
+          <article class="ach glass reveal" data-cat="certification"><p class="when">Test score</p><h3>IELTS overall band 7.5</h3><p>English language test score.</p></article>
+        </div>
+        <p class="muted small-note reveal">Internships and volunteering will be added here when I have them. Add a new card by copying one of the cards above in <code>index.html</code>.</p>
+      </div>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="section">
+      <div class="wrap">
+        <div class="resume glass reveal">
+          <div>
+            <p class="eyebrow">Resume</p>
+            <h2>Want the full picture?</h2>
+            <p>My resume lists my education, teaching work, activities and tools in one page.</p>
+            <a href="assets/Sadia_Ahmed_Resume.pdf" class="btn btn-main" download>Download Resume (PDF)</a>
+          </div>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:ahmedsadia310@gmail.com">ahmedsadia310@gmail.com</a></li>
+            <li><span>Location</span><b>Sylhet, Bangladesh</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal"><p class="eyebrow">Contact</p><h2>Let's talk</h2>
+          <p class="muted">Write to me about my projects, research or any opportunity. I read every message.</p></header>
+        <div class="contact-grid">
+          <div class="reveal">
+            <ul class="contact-list">
+              <li><span>Email</span><a href="mailto:ahmedsadia310@gmail.com">ahmedsadia310@gmail.com</a></li>
+              <li><span>GitHub</span><a href="#" data-link="github">View my GitHub</a></li>
+              <li><span>LinkedIn</span><a href="#" data-link="linkedin">View my LinkedIn</a></li>
+            </ul>
+            <button class="btn btn-ghost" id="copyMail" type="button">Copy email address</button>
+          </div>
+          <form class="form glass reveal" id="form" novalidate>
+            <label for="fname">Your name</label>
+            <input id="fname" name="name" type="text" autocomplete="name" required>
+            <label for="femail">Your email</label>
+            <input id="femail" name="email" type="email" autocomplete="email" required>
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" name="message" rows="5" required></textarea>
+            <p class="err" id="formErr" role="alert"></p>
+            <button class="btn btn-main" type="submit">Send message</button>
+            <p class="hint">This opens your email app with the message ready to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><p>&copy; <span id="year">2026</span> Sadia Ahmed</p><a href="#home">Back to top</a></div>
+  </footer>
+
+  <!-- PROJECT DETAILS -->
+  <dialog id="dlg-herway" class="dlg" aria-labelledby="t-herway">
+    <button class="x" data-close type="button" aria-label="Close">&times;</button>
+    <p class="tag">Full-stack web app · Metropolitan University, Department of CSE</p>
+    <h3 id="t-herway">HerWay</h3>
+    <h4>Purpose</h4>
+    <p>Help people find places in Sylhet and read first-hand experiences from women, so a visit can be planned with more information. It is a student prototype. It does not certify any place as safe.</p>
+    <h4>Problem</h4>
+    <p>Information about how comfortable a place is for women is usually shared only in small private groups, so it is hard to find and hard to search.</p>
+    <h4>Main features</h4>
+    <ul>
+      <li>20 places in Sylhet (cafés, restaurants, a food court) that can be searched and sorted</li>
+      <li>Source link and last-checked date shown for each place</li>
+      <li>Register and log in, with hashed passwords and JWT</li>
+      <li>Reviews from signed-in contributors who tick the women-contributor self-declaration</li>
+      <li>Every review is pending until an admin approves or rejects it</li>
+      <li>Anonymous display option for published reviews</li>
+      <li>Safety details such as lighting and washrooms stay "Not confirmed" until checked</li>
+    </ul>
+    <h4>Technologies</h4>
+    <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Fetch API</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>JWT</li><li>bcryptjs</li><li>Helmet</li><li>express-rate-limit</li></ul>
+    <h4>Limitations</h4>
+    <p>The women-contributor option is a self-declaration and does not verify identity. The login token is stored in localStorage, which is fine for a demo only. The 20 places are a starting list from public sources.</p>
+    <h4>Run it locally</h4>
+    <p>Install Node.js 18+ and MongoDB, run <code>npm install</code>, copy <code>.env.example</code> to <code>.env</code>, run <code>npm run dev</code> and open <code>http://localhost:5000</code>.</p>
+    <p class="muted">HerWay was developed as a university project. The project details above describe the current student prototype and its limitations.</p>
+  </dialog>
+
+  <dialog id="dlg-lifewise" class="dlg" aria-labelledby="t-lifewise">
+    <button class="x" data-close type="button" aria-label="Close">&times;</button>
+    <p class="tag">AI-integrated application</p>
+    <h3 id="t-lifewise">LifeWise</h3>
+    <p>LifeWise includes an income prediction feature that uses machine learning.</p>
+    <p class="muted">Further details about the model, dataset, architecture and implementation will be added when the project documentation is finalized.</p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
